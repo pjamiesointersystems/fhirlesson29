@@ -1,0 +1,13 @@
+[project]
+name = "lesson29"
+version = "0.1.0"
+description = "FHIR Facade Demo Lesson29 Code"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.116.1",
+    "fhir-resources>=8.1.0",
+    "intersystems-irispython>=5.2.0",
+    "redis>=6.4.0",
+    "uvicorn>=0.35.0",
+]

@@ -1,0 +1,18 @@
+{
+    "sqltools.connections": [
+        {
+            "namespace": "DEMO",
+            "connectionMethod": "Server and Port",
+            "showSystem": false,
+            "previewLimit": 50,
+            "server": "127.0.0.1",
+            "port": 8080,
+            "https": false,
+            "askForPassword": false,
+            "driver": "InterSystems IRIS",
+            "name": "DEMO2",
+            "username": "_system",
+            "password": "ISCDEMO"
+        }
+    ]
+}
